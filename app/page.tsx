@@ -72,7 +72,7 @@ export default function Home() {
       <header className="bg-white shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center py-4">
-            <h1 className="text-2xl font-bold text-gray-900">Quizionary</h1>
+            <h1 className="text-2xl font-extrabold text-indigo-800 font-style: italic">Quizionary</h1>
             <div className="flex items-center gap-4">
               <SignedIn>
                 <UserButton afterSignOutUrl="/sign-up" />
@@ -85,7 +85,7 @@ export default function Home() {
       {/* Main Content */}
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-gray-900 mb-4">
+          <h2 className="text-4xl font-bold text-indigo-900 mb-4">
             Generate AI-Powered Quizzes
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
@@ -161,7 +161,7 @@ export default function Home() {
             <button
               onClick={handleStartQuiz}
               disabled={isLoading || !topic.trim()}
-              className="w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-4 px-6 rounded-lg font-semibold text-lg hover:from-blue-700 hover:to-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 transform hover:scale-105"
+              className="w-full bg-gradient-to-r from-blue-900 to-indigo-900 text-white py-4 px-6 rounded-lg font-semibold text-lg hover:from-blue-700 hover:to-indigo-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-200 transform hover:scale-105"
             >
               {isLoading ? (
                 <div className="flex items-center justify-center">
