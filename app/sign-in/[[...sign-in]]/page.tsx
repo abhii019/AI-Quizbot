@@ -4,6 +4,7 @@ import { SignIn } from "@clerk/nextjs";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { useUser } from "@clerk/nextjs";
+import Link from "next/link";
 
 export default function Page() {
   const router = useRouter();
@@ -73,13 +74,13 @@ export default function Page() {
           
           <div className="text-center mt-6">
             <p className="text-sm text-gray-600">
-              Don't have an account?{" "}
-              <a 
+             {`Don't have an account?`}
+              <Link
                 href="/sign-up" 
                 className="text-blue-600 hover:text-blue-700 font-medium"
               >
                 Sign up here
-              </a>
+              </Link>
             </p>
           </div>
         </div>
